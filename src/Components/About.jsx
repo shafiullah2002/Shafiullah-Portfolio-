@@ -21,17 +21,17 @@ function About() {
             About <span className="text-blue-600 dark:text-yellow-400">Me</span>
           </h2>
           <p className="text-gray-600 dark:text-gray-300 text-lg">
-            Hi! I’m Muhammad Shafiullah Khan, a passionate developer and digital
-            marketer. I specialize in building responsive web applications,
-            creating engaging 3D games in Unity, developing desktop applications
-            using .NET, and providing freelance web and Shopify e-commerce
-            solutions. My goal is to combine technology and creativity to build
-            impactful products.
+            Hi! I’m Muhammad Shafiullah Khan, a passionate web developer. I
+            specialize in building responsive and dynamic web applications using
+            HTML, CSS, JavaScript, React, Tailwind CSS, and Firebase. My goal is
+            to create modern, user-friendly, and impactful web solutions.
           </p>
           <p className="text-gray-600 dark:text-gray-300 text-lg">
-            With 2+ years of experience, I have delivered multiple projects from
-            concept to deployment. I love learning new technologies and
-            constantly improving my skills.
+            With 2+ years of experience, I have delivered multiple web projects
+            from concept to deployment, including e-commerce platforms,
+            dashboards, and interactive websites. I love learning new
+            technologies and constantly improving my skills to build the best
+            digital experiences.
           </p>
         </div>
       </div>
