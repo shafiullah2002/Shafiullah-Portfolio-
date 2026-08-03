@@ -1,0 +1,13 @@
+Muhammad Shafiullah Khan
+AI Engineer | Generative AI | LLMs | RAG | Agentic AI
+Location: Gulberg III, Lahore, Pakistan
+Email: shafiniazi554@gmail.com
+Phone: +92 3225039069
+LinkedIn: https://linkedin.com/in/muhmmadshafiullahkhan
+GitHub: https://github.com/shafiullah2002
+
+Professional Summary
+AI Engineer focused on building intelligent applications using Generative AI, Large Language Models, Retrieval-Augmented Generation, Agentic AI, Python, LangChain, LangGraph, FastAPI, React.js, and vector databases.
+
+Core Skills
+Python, FastAPI, LangChain, LangGraph, LangFlow, RAG, ChromaDB, OpenAI APIs, Groq APIs, React.js, Tailwind CSS, Docker, GitHub, Vercel.
